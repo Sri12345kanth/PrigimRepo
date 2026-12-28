@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Chnages made for understanding .git Chnages made for understanding .git
 
 Chnages made for understanding .git Chnages made for understanding .git
+=======
+Chnages made for understanding .git
+
+Changels made frm .git.....
+>>>>>>> main
